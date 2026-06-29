@@ -2,6 +2,43 @@ load("@rules_swift//swift:swift.bzl", "swift_binary")
 
 swift_binary(
     name = "Aufgabe6",
-    srcs = ["main.swift","first.swift", "second.swift"],
+    srcs = ["main.swift","first.swift"],
     visibility = ["//visibility:public"],
 )
+
+swift_binary(
+    name = "Extra",
+    srcs = ["extra.swift"],
+    visibility = ["//visibility:public"],
+)
+
+# BEGIN GENERATED XCODEPROJ
+load("@rules_xcodeproj//xcodeproj:defs.bzl", "top_level_target", "xcodeproj")
+
+filegroup(
+    name = "xcodeproj_extra_files",
+    srcs = glob(
+        ["**/*"],
+        exclude = [
+            "BUILD.bazel",
+            "BUILD",
+            "**/*.xcodeproj/**",
+            "**/.*",
+            "**/.*/**",
+        ],
+        allow_empty = True,
+    ),
+    visibility = ["//visibility:public"],
+)
+
+xcodeproj(
+    name = "xcodeproj",
+    project_name = "Aufgabe6",
+    tags = ["manual"],
+    extra_files = [":xcodeproj_extra_files"],
+    top_level_targets = [
+        "//m323/Sources/Aufgabe6:Aufgabe6",
+        "//m323/Sources/Aufgabe6:Extra",
+    ],
+)
+# END GENERATED XCODEPROJ

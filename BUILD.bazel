@@ -1,5 +1,8 @@
 load("@rules_swift//swift:swift.bzl", "swift_binary")
 
+# Public so the root //:xcodeproj ("forge") can aggregate these targets.
+package(default_visibility = ["//visibility:public"])
+
 # One swift_binary per SwiftPM executableTarget in Package.swift.
 # (No external dependencies, so no deps to track.)
 
@@ -55,3 +58,42 @@ swift_binary(
         "Sources/LeetCode/main.swift",
     ],
 )
+
+# BEGIN GENERATED XCODEPROJ
+load("@rules_xcodeproj//xcodeproj:defs.bzl", "top_level_target", "xcodeproj")
+
+filegroup(
+    name = "xcodeproj_extra_files",
+    srcs = glob(
+        ["**/*"],
+        exclude = [
+            "BUILD.bazel",
+            "BUILD",
+            "**/*.xcodeproj/**",
+            "**/.*",
+            "**/.*/**",
+        ],
+        allow_empty = True,
+    ),
+    visibility = ["//visibility:public"],
+)
+
+xcodeproj(
+    name = "xcodeproj",
+    project_name = "m323",
+    tags = ["manual"],
+    extra_files = [":xcodeproj_extra_files"],
+    top_level_targets = [
+        "//m323:01_MapUebungen",
+        "//m323:02_FilterUebungen",
+        "//m323:03_MapUndFilterUebungen",
+        "//m323:04_FoldLeftUebungen",
+        "//m323:05_FlatMapUebungen",
+        "//m323:06_ForComprehensionsUebungen",
+        "//m323:Aufgabe3",
+        "//m323:LeetCode",
+        "//m323:WeDontLikeCharA",
+        "//m323:m323",
+    ],
+)
+# END GENERATED XCODEPROJ
