@@ -14,7 +14,7 @@
                <EnvironmentBuildable>
                   <BuildableReference
                      BuildableIdentifier = "primary"
-                     BlueprintIdentifier = "00004EB553A7000000000001"
+                     BlueprintIdentifier = "02004EB553A7000000000001"
                      BuildableName = "libSwiftTUI.a"
                      BlueprintName = "SwiftTUI"
                      ReferencedContainer = "container:/Users/cediackermann/Projects/m323/Sources/MiniProject/MiniProject.xcodeproj">
@@ -30,7 +30,7 @@
                <EnvironmentBuildable>
                   <BuildableReference
                      BuildableIdentifier = "primary"
-                     BlueprintIdentifier = "00004EB553A7000000000001"
+                     BlueprintIdentifier = "02004EB553A7000000000001"
                      BuildableName = "libSwiftTUI.a"
                      BlueprintName = "SwiftTUI"
                      ReferencedContainer = "container:/Users/cediackermann/Projects/m323/Sources/MiniProject/MiniProject.xcodeproj">
@@ -48,7 +48,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "00004EB553A7000000000001"
+               BlueprintIdentifier = "02004EB553A7000000000001"
                BuildableName = "libSwiftTUI.a"
                BlueprintName = "SwiftTUI"
                ReferencedContainer = "container:/Users/cediackermann/Projects/m323/Sources/MiniProject/MiniProject.xcodeproj">

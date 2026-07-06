@@ -14,7 +14,7 @@
                <EnvironmentBuildable>
                   <BuildableReference
                      BuildableIdentifier = "primary"
-                     BlueprintIdentifier = "0100FAB81B6F000000000001"
+                     BlueprintIdentifier = "0300FAB81B6F000000000001"
                      BuildableName = "StadtRundlauf"
                      BlueprintName = "StadtRundlauf"
                      ReferencedContainer = "container:/Users/cediackermann/Projects/m323/Sources/MiniProject/MiniProject.xcodeproj">
@@ -30,7 +30,7 @@
                <EnvironmentBuildable>
                   <BuildableReference
                      BuildableIdentifier = "primary"
-                     BlueprintIdentifier = "0100FAB81B6F000000000001"
+                     BlueprintIdentifier = "0300FAB81B6F000000000001"
                      BuildableName = "StadtRundlauf"
                      BlueprintName = "StadtRundlauf"
                      ReferencedContainer = "container:/Users/cediackermann/Projects/m323/Sources/MiniProject/MiniProject.xcodeproj">
@@ -48,7 +48,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "0100FAB81B6F000000000001"
+               BlueprintIdentifier = "0300FAB81B6F000000000001"
                BuildableName = "StadtRundlauf"
                BlueprintName = "StadtRundlauf"
                ReferencedContainer = "container:/Users/cediackermann/Projects/m323/Sources/MiniProject/MiniProject.xcodeproj">
@@ -88,7 +88,7 @@
                <EnvironmentBuildable>
                   <BuildableReference
                      BuildableIdentifier = "primary"
-                     BlueprintIdentifier = "0100FAB81B6F000000000001"
+                     BlueprintIdentifier = "0300FAB81B6F000000000001"
                      BuildableName = "StadtRundlauf"
                      BlueprintName = "StadtRundlauf"
                      ReferencedContainer = "container:/Users/cediackermann/Projects/m323/Sources/MiniProject/MiniProject.xcodeproj">
@@ -101,7 +101,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "0100FAB81B6F000000000001"
+            BlueprintIdentifier = "0300FAB81B6F000000000001"
             BuildableName = "StadtRundlauf"
             BlueprintName = "StadtRundlauf"
             ReferencedContainer = "container:/Users/cediackermann/Projects/m323/Sources/MiniProject/MiniProject.xcodeproj">
@@ -136,7 +136,7 @@
                <EnvironmentBuildable>
                   <BuildableReference
                      BuildableIdentifier = "primary"
-                     BlueprintIdentifier = "0100FAB81B6F000000000001"
+                     BlueprintIdentifier = "0300FAB81B6F000000000001"
                      BuildableName = "StadtRundlauf"
                      BlueprintName = "StadtRundlauf"
                      ReferencedContainer = "container:/Users/cediackermann/Projects/m323/Sources/MiniProject/MiniProject.xcodeproj">
@@ -149,7 +149,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "0100FAB81B6F000000000001"
+            BlueprintIdentifier = "0300FAB81B6F000000000001"
             BuildableName = "StadtRundlauf"
             BlueprintName = "StadtRundlauf"
             ReferencedContainer = "container:/Users/cediackermann/Projects/m323/Sources/MiniProject/MiniProject.xcodeproj">

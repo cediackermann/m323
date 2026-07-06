@@ -17,9 +17,20 @@ _BUNDLE_EXTENSIONS = [
 _TRIPLE_MATCH = re.compile(r"([^-]+-[^-]+)(-\D+)[^-]*(-.*)?")
 
 _SETTINGS = {
+    "arm64-apple-macosx RunnerCoreTests.xctest/Contents/MacOS/RunnerCoreTests": {
+        "c": "-iquote$(PROJECT_DIR) -iquote$(BAZEL_OUT)/darwin_arm64-dbg-ST-9a5aec5712f9/bin -O0 -DDEBUG=1 -fstack-protector -fstack-protector-all",
+        "f": [
+            "$(DEVELOPER_DIR)/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        ],
+        "s": [
+            "$(DEVELOPER_DIR)/Platforms/MacOSX.platform/Developer/usr/lib",
+            "$(BAZEL_OUT)/darwin_arm64-dbg-ST-9a5aec5712f9/bin/m323/Sources/MiniProject",
+        ],
+    },
     "arm64-apple-macosx StadtRundlauf": {
         "c": "-iquote$(PROJECT_DIR) -iquote$(BAZEL_OUT)/darwin_arm64-dbg-ST-9a5aec5712f9/bin -O0 -DDEBUG=1 -fstack-protector -fstack-protector-all",
         "s": [
+            "$(BAZEL_OUT)/darwin_arm64-dbg-ST-9a5aec5712f9/bin/m323/Sources/MiniProject",
             "$(BAZEL_OUT)/darwin_arm64-dbg-ST-9a5aec5712f9/bin/external/+http_archive+swifttui",
         ],
     },
